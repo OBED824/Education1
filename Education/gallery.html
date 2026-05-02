@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <h1>Quality Education</h1>
+        <p>School activities and classroom learning.</p>
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html#mission">Mission</a></li>
+          <li><a href="index.html#principles">Principles</a></li>
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h3>School Activities Gallery</h3>
+      <p class="section-text">Explore a selection of school activities that reflect learning, collaboration, and community engagement.</p>
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Students working together on a project" />
+          <div class="gallery-info">
+            <h4>Team Project</h4>
+            <p>Students collaborate on a group assignment to build communication and problem solving skills.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Teacher explaining lesson to students" />
+          <div class="gallery-info">
+            <h4>Guided Learning</h4>
+            <p>Teachers bring lessons to life with demonstrations and hands-on support.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1532619675605-0a1509ed3ef8?auto=format&fit=crop&w=900&q=80" alt="Students presenting to classmates" />
+          <div class="gallery-info">
+            <h4>Student Presentations</h4>
+            <p>Students share ideas and practice public speaking in a supportive classroom setting.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1514894784390-5d8f5305c56d?auto=format&fit=crop&w=900&q=80" alt="Children reading books in a library" />
+          <div class="gallery-info">
+            <h4>Reading Time</h4>
+            <p>Quiet reading sessions help learners discover new stories and build literacy confidence.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1492667024433-2e41af89db62?auto=format&fit=crop&w=900&q=80" alt="Outdoor learning activity" />
+          <div class="gallery-info">
+            <h4>Outdoor Learning</h4>
+            <p>Students explore nature and learn through outdoor science and activity-based lessons.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1520697222863-16b870f72557?auto=format&fit=crop&w=900&q=80" alt="Classroom art and creativity session" />
+          <div class="gallery-info">
+            <h4>Creative Workshop</h4>
+            <p>Art and creativity sessions help learners express ideas and build collaboration.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <video controls poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="gallery-info">
+            <h4>Learning in Motion</h4>
+            <p>A short classroom video showing students engaged with a collaborative learning exercise.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <video controls poster="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=80">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="gallery-info">
+            <h4>Classroom Highlights</h4>
+            <p>Video highlights from a learning session with students sharing ideas and working together.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2>Quality Education</h2>
+        <p>Supporting student success with meaningful programs and inclusive learning.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#mission">Mission</a></li>
+          <li><a href="index.html#principles">Principles</a></li>
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Email: info@qualityeducation.org</p>
+        <p>Phone: +256 700 000 000</p>
+        <p>Address: 123 Learning Way, Kampala</p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay informed</h4>
+        <p>Receive updates about programs and school activities.</p>
+        <form id="footerNewsletter">
+          <input type="email" id="newsletterEmail" name="newsletterEmail" placeholder="Email address" required />
+          <button type="submit" class="button">Subscribe</button>
+          <p id="newsletterSuccess" class="newsletter-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Quality Education Initiative. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

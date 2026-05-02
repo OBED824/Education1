@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quality Education</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <h1>Quality Education</h1>
+        <p>Building strong learning foundations for every student.</p>
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#principles">Principles</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <h2>Inclusive learning for a better future</h2>
+          <p>Quality education empowers individuals and communities with the skills, knowledge, and confidence to succeed.</p>
+          <button id="learnMoreBtn" class="button">Learn More</button>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Students learning together" />
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="section container">
+      <div class="section-text">
+        <h3>Our Mission</h3>
+        <p>We are committed to delivering high-quality, accessible education that prepares learners for real-world challenges and fosters lifelong growth.</p>
+      </div>
+      <div class="section-cards">
+        <article class="card">
+          <h4>Equity</h4>
+          <p>We support learners from every background to ensure fair access to resources and opportunities.</p>
+        </article>
+        <article class="card">
+          <h4>Engagement</h4>
+          <p>Learning is active, meaningful, and connected to student interests, enabling deeper understanding.</p>
+        </article>
+        <article class="card">
+          <h4>Excellence</h4>
+          <p>We strive for high standards, continuous improvement, and relevant outcomes in every program.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="principles" class="section alt-background">
+      <div class="container">
+        <h3>Core Principles</h3>
+        <div class="principles-grid">
+          <div class="principle">
+            <h4>Student-centered</h4>
+            <p>Programs are designed around student needs, strengths, and learning goals.</p>
+          </div>
+          <div class="principle">
+            <h4>Quality teaching</h4>
+            <p>Educators use research-based methods and ongoing feedback to guide learning.</p>
+          </div>
+          <div class="principle">
+            <h4>Safe environment</h4>
+            <p>We promote spaces where students feel respected, supported, and ready to explore.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section container">
+      <h3>Programs</h3>
+      <div class="programs-grid">
+        <article class="program-card">
+          <h4>Early Learning</h4>
+          <p>Foundational literacy, numeracy, and creative thinking skills for young learners.</p>
+        </article>
+        <article class="program-card">
+          <h4>Teacher Development</h4>
+          <p>Professional development for instructors to improve classroom practice and student outcomes.</p>
+        </article>
+        <article class="program-card">
+          <h4>Community Partnerships</h4>
+          <p>Collaborations with families and local organizations to strengthen support networks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="impact" class="section impact-section">
+      <div class="container impact-content">
+        <div>
+          <h3>Impact in Action</h3>
+          <p>Quality education builds confidence, improves achievement, and helps learners reach meaningful success in school and beyond.</p>
+          <ul>
+            <li>Improved classroom participation</li>
+            <li>Higher graduation readiness</li>
+            <li>Stronger community involvement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <div class="contact-card">
+        <h3>Contact Us</h3>
+        <p>Want to learn more about our programs or join a learning initiative? Send us a message.</p>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+          <button type="submit" class="button">Send Message</button>
+          <p id="formSuccess" class="form-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2>Quality Education</h2>
+        <p>Supporting student success with meaningful programs and inclusive learning.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#principles">Principles</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Email: info@qualityeducation.org</p>
+        <p>Phone: +256 700 000 000</p>
+        <p>Address: 123 Learning Way, Kampala</p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay informed</h4>
+        <p>Receive updates about programs and school activities.</p>
+        <form id="footerNewsletter">
+          <input type="email" id="newsletterEmail" name="newsletterEmail" placeholder="Email address" required />
+          <button type="submit" class="button">Subscribe</button>
+          <p id="newsletterSuccess" class="newsletter-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Quality Education Initiative. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
